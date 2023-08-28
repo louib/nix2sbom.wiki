@@ -11,6 +11,12 @@ The SBOM for the current NixOS system can be obtained with the following command
 nix2sbom --current-system
 ```
 
+## Serialization Formats
+You can use the `-s` option to change the serialization format. For example:
+```
+nix2sbom -f .# -s yaml
+```
+
 ## Logging
 
 The `NIX2SBOM_LOG_LEVEL` environment variable can be used to tune the logging level. The accepted values are `DEBUG`, `INFO`, `WARN` and `ERROR`. The default log level is `INFO`.
