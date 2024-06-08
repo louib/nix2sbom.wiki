@@ -17,6 +17,12 @@ You can use the `-s` option to change the serialization format. For example:
 nix2sbom -f .# -s yaml
 ```
 
+## Runtime dependencies only
+The `--runtime` option will filter out the build dependencies from the output.
+```
+nix2sbom -f .# --runtime-only
+```
+
 ## Logging
 
 The `NIX2SBOM_LOG_LEVEL` environment variable can be used to tune the logging level. The accepted values are `DEBUG`, `INFO`, `WARN` and `ERROR`. The default log level is `INFO`.
