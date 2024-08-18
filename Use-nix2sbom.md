@@ -13,16 +13,22 @@ The SBOM for the current NixOS system can be obtained with the following command
 nix2sbom --current-system
 ```
 
-## Serialization Formats
-You can use the `-s` option to change the serialization format. For example:
+## SBOM Formats
+You can select the SBOM format with the `-f` option:
 ```
-nix2sbom -f .# -s yaml
+nix2sbom .# -f spdx
+```
+
+## Serialization Formats
+You can select the serialization format with the `-s`:
+```
+nix2sbom .# -s yaml
 ```
 
 ## Runtime dependencies only
 The `--runtime` option will filter out the build dependencies from the output.
 ```
-nix2sbom -f .# --runtime-only
+nix2sbom .# --runtime-only
 ```
 
 ## Logging
