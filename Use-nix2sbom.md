@@ -1,8 +1,10 @@
 ## With flakes
 
-The -f argument can be used to target a specific flake reference. For example, run the following command to generate a SBOM for the default package of the flake in the current directory:
+The nix reference format used by `nix2sbom` is the same as for nix flakes. For example, run the following
+command to generate a SBOM for the default package of the flake in the current directory:
+
 ```bash
-nix2sbom -f .#
+nix2sbom .#
 ```
 
 ## On NixOS
